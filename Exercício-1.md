@@ -28,3 +28,5 @@ O programa alterna o pino 13 em dois estados, HIGH e LOW, ou ligado e desligado.
 Após cada estado, há um delay de 1 segundo para que se possa ver facilmente sua alternância.
 
 Desta forma o LED pisca intermitentemente.
+
+[Execução](https://drive.google.com/file/d/1C5rr7mJFxrWu0HGNPnOqXVYD29wTxQq1/view?usp=sharing)
