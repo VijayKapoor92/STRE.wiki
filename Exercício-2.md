@@ -9,9 +9,17 @@ Este exercício demonstra o funcionamento de semáforos e threads no Arduino, ut
 >5. Jumpers
 >6. Protoboard
 
-### Circuito
+## Circuito
 O LED azul deve ser ligado ao pino 13, junto a um resistor de 220 ohms.
 
 O LED vermelho deve ser ligado ao pino 11, junto a um resistor de 220 ohms.
 
-[Circuito](https://csg.tinkercad.com/things/flOIcKQDrNh/t725.png?rev=1619821145449000000&s=&v=1&type=circuits)
+[Circuito no tinkercad](https://csg.tinkercad.com/things/flOIcKQDrNh/t725.png?rev=1619821145449000000&s=&v=1&type=circuits)
+
+## Código
+O código a ser executado está na pasta "exercicio_2".
+
+## Setup
+Para que o programa funcione, é necessário declarar as threads previamente e inicializar o sistema.
+
+Também é necessário especificar os pinos que serão usados para output.
