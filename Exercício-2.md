@@ -23,3 +23,4 @@ O código a ser executado está na pasta "exercicio_2".
 Para que o programa funcione, é necessário declarar as threads previamente e inicializar o sistema.
 
 Também é necessário especificar os pinos que serão usados para output.
+[Execução](https://drive.google.com/file/d/1HDZE_Y80GtO88Ts0Uw8PLyUwB8b5Dk6h/view?usp=sharing)
