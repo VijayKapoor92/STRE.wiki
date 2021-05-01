@@ -4,18 +4,17 @@ O pino 13 possui um LED atrelado a ele.
 
 > São necessários:
 >1. Arduino
->2. LED Vermelho
->3. LED Azul
->4. Resistor de 220 ohms
->5. Jumpers
->6. Protoboard
+>2. LED Azul
+>3. Resistor de 220 ohms
+>4. Jumpers
+>5. Protoboard
 
 ### Circuito
 Na protoboard, deve-se ligar o resistor de 220 ohms à entrada do pino 13.
 
 O LED deve ter ligação com o resistor e o pino GND.
 
-[Imagem do circuito no Tinkercad](https://csg.tinkercad.com/things/0Y2F3ZLZYIR/t725.png?rev=1619807841701000000&s=&v=1&type=circuits)
+[Circuito no Tinkercad](https://csg.tinkercad.com/things/0Y2F3ZLZYIR/t725.png?rev=1619807841701000000&s=&v=1&type=circuits)
 
 ### Código
 O código a ser executado está na pasta "exercicio1".
